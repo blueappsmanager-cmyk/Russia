@@ -1,0 +1,416 @@
+<!doctype html>
+<html lang="en" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Privacy Policy — RusDrive: Russia Traffic Rules (BlueAppsBox)</title>
+    <meta name="description" content="Privacy Policy for RusDrive: Russia Traffic Rules (com.blueapprussdrive.mywebapp) by BlueAppsBox." />
+    <meta name="theme-color" content="#6D28D9" />
+    <style>
+      :root {
+        --primary: #6D28D9;
+        --primary-hover: #5B21B6;
+        --primary-soft: rgba(109, 40, 217, 0.08);
+        --primary-mid: rgba(109, 40, 217, 0.16);
+        --primary-border: rgba(109, 40, 217, 0.28);
+        --bg: #F7F6FA;
+        --surface: #FFFFFF;
+        --surface-alt: #EFEBF6;
+        --ink: #1C152B;
+        --text: #272038;
+        --text-muted: #5C5470;
+        --border: #E2DCEF;
+        --warning-bg: rgba(217, 119, 6, 0.1);
+        --warning-border: rgba(217, 119, 6, 0.35);
+        --shadow: 0 2px 10px rgba(28, 21, 43, 0.05);
+      }
+
+      [data-theme="dark"] {
+        --primary: #8B5CF6;
+        --primary-hover: #7C3AED;
+        --primary-soft: rgba(139, 92, 246, 0.16);
+        --primary-mid: rgba(139, 92, 246, 0.25);
+        --primary-border: rgba(167, 139, 250, 0.35);
+        --bg: #110F18;
+        --surface: #1A1625;
+        --surface-alt: #241E33;
+        --ink: #F5F3FF;
+        --text: #E5E0F5;
+        --text-muted: #A9A0C2;
+        --border: #2F2842;
+        --warning-bg: rgba(245, 158, 11, 0.14);
+        --warning-border: rgba(245, 158, 11, 0.38);
+        --shadow: 0 4px 18px rgba(0, 0, 0, 0.38);
+      }
+
+      *, *::before, *::after { box-sizing: border-box; }
+
+      html, body {
+        margin: 0;
+        padding: 0;
+        background: var(--bg);
+        color: var(--text);
+        font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+        font-size: 16px;
+        line-height: 1.65;
+        -webkit-font-smoothing: antialiased;
+      }
+
+      :focus-visible { outline: 2px solid var(--primary); outline-offset: 2px; }
+
+      h1, h2, h3 { margin: 0; color: var(--ink); line-height: 1.3; }
+      p { margin: 0; }
+
+      .topbar {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        background: var(--surface);
+        border-bottom: 1px solid var(--border);
+        padding: 14px 24px;
+      }
+
+      .topbar-inner {
+        max-width: 940px;
+        margin: 0 auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        flex-wrap: wrap;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        font-size: 1.05rem;
+        font-weight: 700;
+        color: var(--ink);
+      }
+
+      .brand-icon {
+        width: 34px;
+        height: 34px;
+        border-radius: 9px;
+        background: var(--primary);
+        color: #FFFFFF;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 800;
+        font-size: 0.92rem;
+        flex-shrink: 0;
+      }
+
+      .topbar-actions {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        gap: 6px;
+        min-height: 40px;
+        padding: 8px 16px;
+        border-radius: 10px;
+        border: 1px solid var(--primary-border);
+        background: var(--primary-soft);
+        color: var(--primary);
+        font-size: 0.88rem;
+        font-weight: 600;
+        cursor: pointer;
+        white-space: nowrap;
+        transition: background-color 150ms ease, border-color 150ms ease, transform 120ms ease;
+      }
+
+      [data-theme="dark"] .btn { color: #C4B5FD; }
+      .btn:hover { background: var(--primary-mid); border-color: var(--primary); }
+      .btn:active { transform: scale(0.98); }
+
+      .btn-primary {
+        background: var(--primary);
+        border-color: var(--primary);
+        color: #FFFFFF !important;
+      }
+
+      .btn-primary:hover { background: var(--primary-hover); }
+
+      .container {
+        max-width: 940px;
+        margin: 0 auto;
+        padding: 28px 24px 64px;
+      }
+
+      .policy-card {
+        background: var(--surface);
+        border: 1px solid var(--border);
+        border-radius: 18px;
+        padding: 30px;
+        box-shadow: var(--shadow);
+      }
+
+      .policy-header {
+        padding-bottom: 18px;
+        border-bottom: 1px solid var(--border);
+        margin-bottom: 22px;
+      }
+
+      .policy-header h1 {
+        font-size: clamp(1.45rem, 2.8vw, 2rem);
+        font-weight: 800;
+      }
+
+      .pkg-line {
+        font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+        font-size: 0.86rem;
+        color: var(--primary);
+        margin-top: 6px;
+        word-break: break-all;
+      }
+
+      [data-theme="dark"] .pkg-line { color: #C4B5FD; }
+
+      .info-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 12px;
+        margin-bottom: 22px;
+      }
+
+      .info-tile {
+        background: var(--surface-alt);
+        border: 1px solid var(--border);
+        border-radius: 12px;
+        padding: 14px 16px;
+      }
+
+      .info-label { font-size: 0.78rem; color: var(--text-muted); margin-bottom: 4px; }
+      .info-val { font-weight: 700; font-size: 0.94rem; color: var(--ink); word-break: break-word; }
+
+      .notice-box {
+        background: var(--warning-bg);
+        border: 1px solid var(--warning-border);
+        border-radius: 12px;
+        padding: 14px 18px;
+        margin-bottom: 24px;
+        font-size: 0.92rem;
+      }
+
+      .policy-sections { display: flex; flex-direction: column; gap: 18px; }
+
+      .policy-section {
+        padding-bottom: 18px;
+        border-bottom: 1px solid var(--border);
+      }
+
+      .policy-section:last-child { padding-bottom: 0; border-bottom: none; }
+      .policy-section h2 { font-size: 1.06rem; margin-bottom: 8px; }
+      .policy-section p, .policy-section li { font-size: 0.95rem; color: var(--text-muted); }
+      .policy-section p + p { margin-top: 8px; }
+      .policy-section ul { margin: 8px 0 0; padding-left: 20px; display: flex; flex-direction: column; gap: 6px; }
+
+      .footer {
+        margin-top: 26px;
+        text-align: center;
+        font-size: 0.84rem;
+        color: var(--text-muted);
+      }
+
+      .toast {
+        position: fixed;
+        bottom: 24px;
+        right: 24px;
+        background: var(--ink);
+        color: var(--bg);
+        padding: 12px 18px;
+        border-radius: 10px;
+        font-size: 0.88rem;
+        font-weight: 600;
+        box-shadow: var(--shadow);
+        opacity: 0;
+        transform: translateY(10px);
+        pointer-events: none;
+        transition: opacity 180ms ease, transform 180ms ease;
+        z-index: 40;
+      }
+
+      .toast.show { opacity: 1; transform: translateY(0); }
+
+      @media (max-width: 720px) {
+        .info-grid { grid-template-columns: 1fr; }
+        .container { padding: 18px 14px 48px; }
+        .policy-card { padding: 20px 18px; }
+      }
+
+      @media print {
+        .topbar, .no-print { display: none !important; }
+        body { background: #FFFFFF; color: #111111; }
+        .policy-card { border: none; box-shadow: none; padding: 0; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">
+          <span class="brand-icon" aria-hidden="true">RU</span>
+          <span>RusDrive — Privacy Policy</span>
+        </div>
+        <div class="topbar-actions">
+          <button type="button" class="btn" id="theme-toggle-btn">Night Mode</button>
+          <button type="button" class="btn" id="print-btn">Print / Save PDF</button>
+          <button type="button" class="btn btn-primary" id="copy-policy-btn">Copy Policy Text</button>
+        </div>
+      </div>
+    </header>
+
+    <main class="container">
+      <article class="policy-card" id="policy-card">
+        <div class="policy-header">
+          <h1>Privacy Policy — RusDrive: Russia Traffic Rules</h1>
+          <div class="pkg-line">Package Name: com.blueapprussdrive.mywebapp</div>
+        </div>
+
+        <div class="info-grid">
+          <div class="info-tile">
+            <div class="info-label">Developer / Company</div>
+            <div class="info-val">BlueAppsBox</div>
+          </div>
+          <div class="info-tile">
+            <div class="info-label">Contact Email</div>
+            <div class="info-val">blueappsmanager@gmail.com</div>
+          </div>
+          <div class="info-tile">
+            <div class="info-label">Effective Date</div>
+            <div class="info-val">December 7, 2026</div>
+          </div>
+        </div>
+
+        <div class="notice-box">
+          <strong>Independent Educational App Notice:</strong> RusDrive: Russia Traffic Rules is published by <strong>BlueAppsBox</strong> as an independent educational self-study resource. It is NOT an official government service and is NOT affiliated with, sponsored by, or endorsed by the Ministry of Internal Affairs of Russia (MVD), the State Traffic Safety Inspectorate (GIBDD), or the Gosuslugi portal.
+        </div>
+
+        <div class="policy-sections">
+          <section class="policy-section">
+            <h2>1. Application Scope &amp; Overview</h2>
+            <p>This Privacy Policy governs <strong>RusDrive: Russia Traffic Rules</strong> (Package ID: <code>com.blueapprussdrive.mywebapp</code>), developed and maintained by <strong>BlueAppsBox</strong>. The application provides bilingual (English and Russian) driving theory study guides covering Russian PDD traffic rules, GOST road signs, winter driving safety, dashboard symbols, and Category B practice quizzes.</p>
+          </section>
+
+          <section class="policy-section">
+            <h2>2. Information We Do NOT Collect</h2>
+            <p>RusDrive: Russia Traffic Rules follows an offline-first, privacy-respecting design. BlueAppsBox does not require registration or user accounts, and does not collect, sell, rent, or transmit personally identifiable data to external servers.</p>
+            <ul>
+              <li>No collection of passport numbers, SNILS, driver license IDs, phone numbers, or email addresses inside the app.</li>
+              <li>No access to device GPS location, camera, microphone, contacts, SMS, or call logs.</li>
+              <li>No third-party behavioral advertising trackers or cross-app user profiling SDKs.</li>
+            </ul>
+          </section>
+
+          <section class="policy-section">
+            <h2>3. Local Storage on Your Device</h2>
+            <p>Your optional learner display name, language preference (English or Russian), light/night theme choice, completed lessons, quiz scores, mistake logs, bookmarks, and checklist items are stored strictly locally on your device using browser/WebView local storage.</p>
+            <p>This local study data never leaves your device and can be deleted anytime via the Settings screen or by clearing app storage.</p>
+          </section>
+
+          <section class="policy-section">
+            <h2>4. Device Features &amp; External Portal Links</h2>
+            <p>Optional click/quiz audio feedback uses local WebAudio tones with zero microphone recording. Tapping Share App opens your operating system's standard share sheet.</p>
+            <p>The License Guide may include informational links or references to public GIBDD or Gosuslugi informational portals. Visiting any external website requires internet connectivity and is governed solely by that third-party website’s privacy policy.</p>
+          </section>
+
+          <section class="policy-section">
+            <h2>5. Children’s Privacy</h2>
+            <p>RusDrive: Russia Traffic Rules is an educational driving theory tool designed for learners of eligible licensing age. Because BlueAppsBox collects no personal user data, no personal information from children under 13 (or the minimum legal age in your jurisdiction) is collected or stored.</p>
+          </section>
+
+          <section class="policy-section">
+            <h2>6. Data Control &amp; Contact Information</h2>
+            <p>You retain full control over locally saved study data. BlueAppsBox may revise this Privacy Policy periodically with an updated Effective Date.</p>
+            <p>For privacy inquiries or Play Console support regarding <strong>RusDrive: Russia Traffic Rules</strong> (<code>com.blueapprussdrive.mywebapp</code>), contact <strong>BlueAppsBox</strong> at: <a href="mailto:blueappsmanager@gmail.com" style="color: inherit; font-weight: 700;">blueappsmanager@gmail.com</a></p>
+          </section>
+        </div>
+      </article>
+
+      <footer class="footer">
+        <p>© 2026 BlueAppsBox · RusDrive: Russia Traffic Rules (com.blueapprussdrive.mywebapp)</p>
+      </footer>
+    </main>
+
+    <div class="toast" id="toast" role="status"></div>
+
+    <script>
+      (function () {
+        const themeBtn = document.getElementById('theme-toggle-btn');
+        const printBtn = document.getElementById('print-btn');
+        const copyBtn = document.getElementById('copy-policy-btn');
+        const toastEl = document.getElementById('toast');
+
+        function showToast(msg) {
+          if (!toastEl) return;
+          toastEl.textContent = msg;
+          toastEl.classList.add('show');
+          clearTimeout(showToast._t);
+          showToast._t = setTimeout(function () {
+            toastEl.classList.remove('show');
+          }, 2400);
+        }
+
+        function copyText(text) {
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(text).then(function () {
+              showToast('Privacy Policy copied to clipboard');
+            }).catch(function () {
+              fallbackCopy(text);
+            });
+          } else {
+            fallbackCopy(text);
+          }
+        }
+
+        function fallbackCopy(text) {
+          var ta = document.createElement('textarea');
+          ta.value = text;
+          ta.style.position = 'fixed';
+          ta.style.opacity = '0';
+          document.body.appendChild(ta);
+          ta.select();
+          try {
+            document.execCommand('copy');
+            showToast('Privacy Policy copied to clipboard');
+          } catch (_) {
+            showToast('Copy failed — please copy manually');
+          }
+          ta.remove();
+        }
+
+        if (themeBtn) {
+          themeBtn.addEventListener('click', function () {
+            var root = document.documentElement;
+            var isDark = root.getAttribute('data-theme') === 'dark';
+            root.setAttribute('data-theme', isDark ? 'light' : 'dark');
+            themeBtn.textContent = isDark ? 'Night Mode' : 'Light Mode';
+          });
+        }
+
+        if (printBtn) {
+          printBtn.addEventListener('click', function () {
+            window.print();
+          });
+        }
+
+        if (copyBtn) {
+          copyBtn.addEventListener('click', function () {
+            var card = document.getElementById('policy-card');
+            if (!card) return;
+            copyText(card.innerText.trim());
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>
